@@ -1,56 +1,399 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://toosiappco.ir/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <loc>https://toosiappco.ir/fa/</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/"/>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://toosiappco.ir/app-projects.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <loc>https://toosiappco.ir/en/</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://toosiappco.ir/de/</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://toosiappco.ir/ar/</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://toosiappco.ir/fa/app-projects.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/app-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/app-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/app-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/app-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/app-projects.html"/>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://toosiappco.ir/custom-websites.html</loc>
-    <lastmod>2026-11-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <loc>https://toosiappco.ir/en/app-projects.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/app-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/app-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/app-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/app-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/app-projects.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://toosiappco.ir/electrical-projects.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <loc>https://toosiappco.ir/de/app-projects.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/app-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/app-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/app-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/app-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/app-projects.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://toosiappco.ir/ar/app-projects.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/app-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/app-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/app-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/app-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/app-projects.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://toosiappco.ir/fa/electrical-projects.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/electrical-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/electrical-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/electrical-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/electrical-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/electrical-projects.html"/>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://toosiappco.ir/design-build-projects.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <loc>https://toosiappco.ir/en/electrical-projects.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/electrical-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/electrical-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/electrical-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/electrical-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/electrical-projects.html"/>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://toosiappco.ir/projects-in-development.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <loc>https://toosiappco.ir/de/electrical-projects.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/electrical-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/electrical-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/electrical-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/electrical-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/electrical-projects.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://toosiappco.ir/ar/electrical-projects.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/electrical-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/electrical-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/electrical-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/electrical-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/electrical-projects.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://toosiappco.ir/fa/design-build-projects.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/design-build-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/design-build-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/design-build-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/design-build-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/design-build-projects.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://toosiappco.ir/en/design-build-projects.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/design-build-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/design-build-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/design-build-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/design-build-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/design-build-projects.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://toosiappco.ir/de/design-build-projects.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/design-build-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/design-build-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/design-build-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/design-build-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/design-build-projects.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://toosiappco.ir/ar/design-build-projects.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/design-build-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/design-build-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/design-build-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/design-build-projects.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/design-build-projects.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://toosiappco.ir/fa/projects-in-development.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/projects-in-development.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/projects-in-development.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/projects-in-development.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/projects-in-development.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/projects-in-development.html"/>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
   </url>
   <url>
-    <loc>https://toosiappco.ir/consultation-order.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <loc>https://toosiappco.ir/en/projects-in-development.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/projects-in-development.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/projects-in-development.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/projects-in-development.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/projects-in-development.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/projects-in-development.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://toosiappco.ir/de/projects-in-development.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/projects-in-development.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/projects-in-development.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/projects-in-development.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/projects-in-development.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/projects-in-development.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://toosiappco.ir/ar/projects-in-development.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/projects-in-development.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/projects-in-development.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/projects-in-development.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/projects-in-development.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/projects-in-development.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://toosiappco.ir/fa/custom-websites.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/custom-websites.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/custom-websites.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/custom-websites.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/custom-websites.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/custom-websites.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://toosiappco.ir/en/custom-websites.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/custom-websites.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/custom-websites.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/custom-websites.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/custom-websites.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/custom-websites.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://toosiappco.ir/de/custom-websites.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/custom-websites.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/custom-websites.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/custom-websites.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/custom-websites.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/custom-websites.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://toosiappco.ir/ar/custom-websites.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/custom-websites.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/custom-websites.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/custom-websites.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/custom-websites.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/custom-websites.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://toosiappco.ir/fa/consultation-order.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/consultation-order.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/consultation-order.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/consultation-order.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/consultation-order.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/consultation-order.html"/>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://toosiappco.ir/app-activation.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <loc>https://toosiappco.ir/en/consultation-order.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/consultation-order.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/consultation-order.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/consultation-order.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/consultation-order.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/consultation-order.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://toosiappco.ir/de/consultation-order.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/consultation-order.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/consultation-order.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/consultation-order.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/consultation-order.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/consultation-order.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://toosiappco.ir/ar/consultation-order.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/consultation-order.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/consultation-order.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/consultation-order.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/consultation-order.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/consultation-order.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://toosiappco.ir/fa/app-activation.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/app-activation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/app-activation.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/app-activation.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/app-activation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/app-activation.html"/>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://toosiappco.ir/contact.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <loc>https://toosiappco.ir/en/app-activation.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/app-activation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/app-activation.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/app-activation.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/app-activation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/app-activation.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://toosiappco.ir/de/app-activation.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/app-activation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/app-activation.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/app-activation.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/app-activation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/app-activation.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://toosiappco.ir/ar/app-activation.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/app-activation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/app-activation.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/app-activation.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/app-activation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/app-activation.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://toosiappco.ir/fa/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/contact.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://toosiappco.ir/en/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/contact.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://toosiappco.ir/de/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/contact.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://toosiappco.ir/ar/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="fa" href="https://toosiappco.ir/fa/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://toosiappco.ir/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://toosiappco.ir/de/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://toosiappco.ir/ar/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://toosiappco.ir/fa/contact.html"/>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
   </url>
