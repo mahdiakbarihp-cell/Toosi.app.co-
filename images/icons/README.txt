@@ -1,7 +1,25 @@
-آیکون‌های کارت پروژه‌ها را اینجا قرار دهید:
+========================================
+آیکون‌های کارت پروژه‌ها و اپ‌ها
+========================================
 
-- jetdj.webp          (برای JetDJ)
-- mobel.webp          (برای مستر تختشو)
-- boxiransilent.webp  (برای باکس ایران سایلنت)
+پوشه: images/icons/
 
-سایز پیشنهادی: مربع یا کمی عمودی، حداقل 200x200 پیکسل، فرمت WebP یا PNG.
+----- پروژه‌های App -----
+boxiran-power.webp       → واحد برق – باکس ایران
+boxiran-management.webp  → صنایع بزرگ باکس ایران
+moshtari-share.webp      → Moshtari Share
+boxiran-browser.webp     → BOXIRAN Browser
+gahban.webp              → تقویم گاه‌بان
+minercable.webp          → کابل‌سنج ماینر
+jetplayer.webp           → JetPlayer
+saakht.webp              → ساخت (SAAKHT)
+
+----- در حال توسعه -----
+jetdj.webp               → vocaldj / JetDJ
+mobel.webp               → Mobel.beigi (مستر تختشو)
+
+----- طراحی سایت -----
+boxiransilent.webp       → باکس ایران سایلنت
+
+سایز پیشنهادی: مربع یا کمی عمودی، حداقل ۲۰۰×۲۰۰ پیکسل
+فرمت: WebP (ترجیح) یا PNG
